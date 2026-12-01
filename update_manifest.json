@@ -4,13 +4,13 @@
   "server_name": "GitHub GP-H",
   "channels": {
     "test": {
-      "version": "0.48.96",
-      "url": "https://github.com/clienteg1603/GP-H-Central-Historica-Releases/releases/download/v0.48.96-test/GP-H_update_v0.48.96.zip",
-      "sha256": "83d3a48ad6c0727568cb2acc194a06062952f02982173990669f5417d313d0b6",
+      "version": "0.48.97",
+      "url": "https://github.com/clienteg1603/GP-H-Central-Historica-Releases/releases/download/v0.48.97-test/GP-H_update_v0.48.97.zip",
+      "sha256": "7f681eb5bd5ddad652e2d1eed9218bde6f77d46956acd7fde7ff1aadeb171723",
       "notes": "Atualização de teste automática do GP-H Central Histórica",
-      "published_at": "2026-12-01T11:47:38+00:00",
+      "published_at": "2026-12-01T22:17:28+00:00",
       "mirrors": [
-        "https://raw.githubusercontent.com/clienteg1603/GP-H-Central-Historica-Releases/ae3818d26fd16f7ad28d1dcada7ee6c996ff2eb1/GP-H_update.zip"
+        "https://raw.githubusercontent.com/clienteg1603/GP-H-Central-Historica-Releases/9b7629d7a32a79852fed32f0cd758d1494ce8529/GP-H_update.zip"
       ]
     },
     "stable": {
@@ -22,5 +22,5 @@
       "mirrors": []
     }
   },
-  "updated_at": "2026-12-01T11:47:38+00:00"
+  "updated_at": "2026-12-01T22:17:28+00:00"
 }
